@@ -1,0 +1,11 @@
+ssh level0@127.0.0.1 -p 4242
+
+The port routing must be changed in 42 School we will use 42420 forwarded to 4242 in QEMU
+
+# Import binary in Ghidra
+- Open Ghidra and create a new Non-shared project
+- Tool chest > CodeBrowser, Then : File > Import File
+- Select the file and click OK
+- Select the file format as ELF and click OK
+- Click OK on the next window to analyze the file (cf source file)
+- After analysis, review the decompiled code for vulnerabilities.
